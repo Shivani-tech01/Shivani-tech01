@@ -41,7 +41,8 @@ Currently improving my programming and problem-solving skills while exploring th
 ## Connect with me
 - LinkedIn: www.linkedin.com/in/
 shivani-singh-5506a136a
-- Email: shivanirsingh.01@gmail.com
+- Email: shivanirsingh01@gmail.com
+
 
 ## My Philosophy
 
